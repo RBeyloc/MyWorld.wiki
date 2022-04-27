@@ -38,19 +38,22 @@ This means that the interface offered to the app user will show a first option m
 
 * Management of users
 
-Users of a library are usually created with full personal attributes defined but eventually some of them would require an update; rarelly a library user is going to be deleted from the DB; this only happens if an huge error was done when a new user is declared. But there is an attribute of status that currently would require changes. The status of a user could be described as "lending enabled", "lending disabled", "banned" or "deceased". Anyway a Library must keep a users DB that offers library personel to search easily users to manage this entities.
+Users of a library are usually created with full personal attributes defined but eventually some of them would require an update; rarelly a library user is going to be deleted from the DB; this only happens if an huge error was done when a new user is declared. But there is an attribute of status that currently would require changes. The status of a user could be described as "lending enabled", "lending disabled or temporary banned" or "deceased". Anyway a Library must keep a users DB that offers library personel to search easily users to manage this entities.
 
 So, users management will require some especific operations that are going to be enumerated and updated if proceed:
 
-Create a new user
-Update user status
-Delete wrong user created
-Update user wrong data (do be detailed)
-Get user by libraryId
-Get user/s data by name + surname
-      
+1. Create a new user with all data
+2. Update user status by libraryId
+3. Delete wrong user created by libraryId
+4. Update user wrong data (do be detailed furthermore)
+5. Get user details and status by libraryId
+6. Get user/s list data by name + surname
+7. Get list of all users
+8. Get list of temporary banned users      
 
 * Management of content items
+
+
 
 * Lending services
 
