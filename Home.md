@@ -89,7 +89,7 @@ _Items in a library could be of different nature: books, CD, DVD, etc. This item
 
 _This domain is where especific operations associated to lending services of an item to a user will be described. In a basic way a lending ever involves an item and a user; it means some options related to items or users will be offered again in this menu (but not inmplemented twice). We will list all operations but signalling with a (*) symbol the ones mentioned yet._
 
-**1. **
+**1. Get item data by libraryId(*)**
 
 
 ## UML Class Diagrams
