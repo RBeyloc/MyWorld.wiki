@@ -53,12 +53,24 @@ So, users management will require some especific operations that are going to be
 
 * Management of content items
 
-Items in a library could be of different nature: books, CD, DVD, etc. This items  
+Items in a library could be of different nature: books, CD, DVD, etc. This items could de lended to an user for a periode if their status is avaliable. We must consider that many items of the same "edition" could be added to de library items database (each with a unique libraryId); if we have an an item of an edition and we want to add a new item of the same kind we probably want to copy the basic data of the existing one to create the new one. Anyway we need operations to change availability of an item (available, unanvailable, lost). We need an operation to delete a wrong introduced item. Eventually operations to modify a register. Last, but not least, operations to search items by title, author, libraryId and results filtered by availability.  
 
 1. Create a new item with all data
-2. 
+2. Create an item copiing data from another one (by libraryId)
+3. Get item data by libraryId
+4. Get list of items data by author
+5. Get list of items data by title
+6. Get available items data by author
+7. Get available items data by title
+8. Get all items data
+9. Get all different items data
+10. Get all items data with lost status
 
 * Lending services
+
+This domain is where especific operations associated to lending services of an item to a user will be described. In a basic way a lending ever involves an item and a user; it means some options related to items or users will be offered again in this menu (but not inmplemented twice). We will list all operations but signalling with a (*) symbol the ones mentioned yet.
+
+1. 
 
 ## UML Class Diagrams
 
