@@ -40,7 +40,9 @@ This means that the interface offered to the app user will show a first option m
 
 ### MVC engine diagram 
 
-This diagram shows the initial concept of the MVC engine that is going to be used; it is a mockup o btained from another project and will be further developed to match the Library Project domain. 
+This diagram shows the initial concept of the MVC engine that is going to be used; it is a mockup o btained from another project and will be further evolved to match the Library Project domain. 
+
+![MVC - UML Diagram v 0.0](https://github.com/RBeyloc/MyWorld/blob/master/MyWorld/documentationImages/MVC%20UML%20Class%20Diagram.png)
 
 
 
