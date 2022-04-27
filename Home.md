@@ -1,8 +1,22 @@
-Welcome to the MyWorld - Project Library wiki!
+# Welcome to the MyWorld - Project Library wiki!
 
-Draft
+## Draft
 
-Project goal
-Scrum roles
-Meeting rules
+### Project goals
+
+### Scrum roles
+
+### Meeting rules
+
+## Mockup
+
+### Main Menu
+
+### Detailed Operations
+
+## UML Class Diagrams
+
+### MVC engine diagram 
+
+### Entity classes diagram
 
