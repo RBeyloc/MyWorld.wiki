@@ -9,7 +9,9 @@ The goal of this project is to develope a Java SE desktop app, by console user i
 ### Scrum roles
 
 **Product Owner**
+
 **Scrum Master**
+
 **Development Team Members**
 
 ### Meeting rules
