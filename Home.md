@@ -1,4 +1,4 @@
-# Welcome to the MyWorld - Project Library wiki!
+# Welcome to the Project Library wiki!
 
 ## Draft
 
