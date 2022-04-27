@@ -26,7 +26,13 @@ The goal of this project is to develope a Java SE desktop app, by console user i
 
 ### Main Menu
 
+The aproach to library personnel work will be divided in three main categories (domains): 
 
+1. management of users
+2. management of content items (books, media supports)
+3. lending services
+
+This means that the interface offered to the app user will show a first option menu enabling user to select what kind of operation ( related to wich domain) wants to execute. Depending on the option selected from the main menu by the user a secondary menu will be shown in order to restrict operations offered to the domain of operations desired. 
 
 ### Detailed Operations
 
