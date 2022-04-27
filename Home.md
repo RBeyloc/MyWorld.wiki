@@ -4,7 +4,7 @@
 
 ### Project goals
 
-_The goal of this project is to develope a Java SE desktop app, by console user interface, to assist library personel to manage the book/Media content lending operations, as well as users and content items storing in a DB system. The app is going to be limited to a simple first stage, as professional developement practice aproach, but must be developed using MVC architecture to ensure scalability.  _  
+_The goal of this project is to develope a Java SE desktop app, by console user interface, to assist library personel to manage the book/Media content lending operations, as well as users and content items storing in a DB system. The app is going to be limited to a simple first stage, as professional developement practice aproach, but must be developed using MVC architecture to ensure scalability._  
 
 ### Scrum roles
 
@@ -26,13 +26,13 @@ _The goal of this project is to develope a Java SE desktop app, by console user 
 
 ### Main Menu
 
-_The aproach to library personnel work will be divided in three main categories (domains): _
+_The aproach to library personnel work will be divided in three main categories (domains):_
 
 1. Management of users
 2. Management of content items (books, media supports)
 3. Lending services
 
-_This means that the interface offered to the app user will show a first option menu enabling user to select what kind of operation ( related to wich domain) wants to execute. Depending on the option selected from the main menu by the user a secondary menu will be shown in order to restrict operations offered to the domain of operations desired. _
+_This means that the interface offered to the app user will show a first option menu enabling user to select what kind of operation ( related to wich domain) wants to execute. Depending on the option selected from the main menu by the user a secondary menu will be shown in order to restrict operations offered to the domain of operations desired._
 
 ### Detailed Operations
 
@@ -53,7 +53,7 @@ _So, users management will require some especific operations that are going to b
 
 * Management of content items
 
-_Items in a library could be of different nature: books, CD, DVD, etc. This items could de lended to an user for a periode if their status is avaliable. We must consider that many items of the same "edition" could be added to de library items database (each with a unique libraryId); if we have an an item of an edition and we want to add a new item of the same kind we probably want to copy the basic data of the existing one to create the new one. Anyway we need operations to change availability of an item (available, unanvailable, lost). We need an operation to delete a wrong introduced item. Eventually operations to modify a register. Last, but not least, operations to search items by title, author, libraryId and results filtered by availability.  _
+_Items in a library could be of different nature: books, CD, DVD, etc. This items could de lended to an user for a periode if their status is avaliable. We must consider that many items of the same "edition" could be added to de library items database (each with a unique libraryId); if we have an an item of an edition and we want to add a new item of the same kind we probably want to copy the basic data of the existing one to create the new one. Anyway we need operations to change availability of an item (available, unanvailable, lost). We need an operation to delete a wrong introduced item. Eventually operations to modify a register. Last, but not least, operations to search items by title, author, libraryId and results filtered by availability._
 
 1. Create a new item with all data
 2. Create an item copiing data from another one (by libraryId)
@@ -76,7 +76,7 @@ _This domain is where especific operations associated to lending services of an 
 
 ### MVC engine diagram 
 
-_This diagram shows the initial concept of the MVC engine that is going to be used; it is a mockup o btained from another project and will be further evolved to match the Library Project domain. _
+_This diagram shows the initial concept of the MVC engine that is going to be used; it is a mockup o btained from another project and will be further evolved to match the Library Project domain._
 
 ![MVC - UML Diagram v 0.0](https://github.com/RBeyloc/MyWorld/blob/master/MyWorld/documentationImages/MVC%20UML%20Class%20Diagram.png)
 
