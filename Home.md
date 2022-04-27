@@ -53,7 +53,10 @@ So, users management will require some especific operations that are going to be
 
 * Management of content items
 
+Items in a library could be of different nature: books, CD, DVD, etc. This items  
 
+1. Create a new item with all data
+2. 
 
 * Lending services
 
