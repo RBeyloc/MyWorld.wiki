@@ -59,7 +59,7 @@ _So, users management will require some especific operations that are going to b
 
 **7. Get list of all users**
 
-**8. Get list of temporary banned users  **    
+**8. Get list of temporary banned users**    
 
 * Management of content items
 
