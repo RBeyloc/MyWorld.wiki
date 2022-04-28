@@ -22,29 +22,9 @@ _The goal of this project is to develope a Java SE desktop app, by console user 
 * 
 * 
 
-## Mockup v 0.1
+## Mockups
 
-### Main Menu
-
-**1. Management of users**
-
-**2. Management of content items (books, media supports)**
-
-**3. Lending services**
-
-* Management of users
-
-**1. Create a new user with all data**
-**2. List all users**
-  
-* Management of content items
-
-**1. Create a new item with all data**
-**2. List all items**
-
-* Lending services
-
-**1. Create a lending by userId and itemId**
+Mockup v 0.1 : 
 
 
 ## UML Class Diagrams
