@@ -8,11 +8,14 @@ _The goal of this project is to develope a Java SE desktop app, by console user 
 
 ### Scrum roles
 
-**Product Owner: Albert**
+**Product Owner:** Albert Yarza
 
 **Scrum Master**
 
 **Development Team Members**
+Giselle Montero
+Àlex M. Sanguino
+Ricard Beyloc
 
 ### Meeting rules
 
