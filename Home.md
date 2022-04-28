@@ -24,7 +24,7 @@ _The goal of this project is to develope a Java SE desktop app, by console user 
 
 ## Mockups
 
-Mockup v 0.1 : 
+[Mockup v 0.1](https://github.com/RBeyloc/MyWorld/wiki/Mockup-v-0.1)
 
 
 ## UML Class Diagrams
