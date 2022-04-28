@@ -8,29 +8,29 @@ Choose a topic:
 
 0.- Exit  
 
-**1**  
+_**1**_  
 
 ** Users **  
 Choose an option:  
 1.- Create a new User  
 0.- Go Back  
 
-**1**  
+_**1**_  
 
 ** Create a new User **  
 
 Write user's name  
-**John**  
+_**John**_  
 Write user's lastname  
-**Doe**  
+_**Doe**_  
 Write user's birthdate (dd/mm/yyyy)  
-**01/05/1995**  
+_**01/05/1995**_  
 Write user's adress  
-**42 Wallaby Way, Sidney**  
+_**42 Wallaby Way, Sidney**_  
 Write user's email  
-**johndoe@gmail.com**  
+_**johndoe@gmail.com**_  
 Write user's phone  
-**6671234321**  
+_**6671234321**_  
 
 User John Doe with id number 0000001 has been created.  
 
@@ -39,7 +39,7 @@ Choose an option:
 1.- Create a new User  
 0.- Go Back  
 
-**0**   
+_**0**_   
 
 ....................................     
 Choose a topic:   
@@ -50,14 +50,14 @@ Choose a topic:
 
 0.- Exit  
 
-**2**  
+_**2**_  
 
 ** Items **  
 Choose an option:  
 1.- Create a new Item  
 0.- Go back   
  
-**1**  
+_**1**_  
 
 ** Create a new item **    
 Write item's title    
@@ -74,25 +74,25 @@ Choose a topic:
 
 0.- Exit  
 
-**3**  
+_**3**_  
 
 ** Lending Service **  
 1.- Create a new item lending  
 
 0.- Go back   
 
-**1**  
+_**1**_  
 
 ** Create a new lending**  
 Write the ID from user:  
-**0000001**    
-Write the SKY number from Item:  
-**000000001**  
+_**0000001**_    
+Write the SKU number from Item:  
+_**000000001**_  
 Borrow Around the world in 80 days to John Doe?  
 1.Yes  
 2.No  
 
-**1**  
+_**1**_  
 
 Lending service Completed.  
 User: John Doe  
@@ -104,7 +104,7 @@ Return date: 15/05/2022
 
 0.- Go back  
 
-**0**  
+_**0**_  
 
 Choose a topic:  
 
@@ -114,7 +114,7 @@ Choose a topic:
 
 0.- Exit  
 
-**0**
+_**0**_
 
 Closing app.  
 Thank you. Come back soon.  
