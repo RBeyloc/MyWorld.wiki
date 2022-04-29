@@ -23,17 +23,17 @@ _So, users management will require some especific operations that are going to b
 
 **2. Update user status by libraryId**
 
-**3. Delete wrong user created by libraryId**
+~~**3. Delete wrong user created by libraryId**~~
 
-**4. Update user wrong data (do be detailed furthermore)**
+~~**4. Update user wrong data (do be detailed furthermore)**~~
 
 **5. Get user details and status by libraryId**
 
-**6. Get user/s list data by name + surname**
+~~**6. Get user/s list data by name + surname**~~
 
 **7. Get list of all users**
 
-**8. Get list of temporary banned users**    
+~~**8. Get list of temporary banned users**~~   
 
 * Management of content items
 
