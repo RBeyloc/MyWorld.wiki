@@ -41,26 +41,28 @@ _Items in a library could be of different nature: books, CD, DVD, etc. This item
 
 **1. Create a new item with all data**
 
-**2. Create an item copiing data from another one (by libraryId)**
+~~**2. Create an item copiing data from another one (by libraryId)**~~
 
 **3. Get item data by libraryId**
 
-**4. Get list of items data by author**
+~~**4. Get list of items data by author**~~
 
-**5. Get list of items data by title**
+~~**5. Get list of items data by title**~~
 
-**6. Get available items data by author**
+~~**6. Get available items data by author**~~
 
-**7. Get available items data by title**
+~~**7. Get available items data by title**~~
 
 **8. Get all items data**
 
 **9. Get all different items data**
 
-**10. Get all items data with lost status**
+~~**10. Get all items data with lost status**~~
 
 * Lending services
 
 _This domain is where especific operations associated to lending services of an item to a user will be described. In a basic way a lending ever involves an item and a user; it means some options related to items or users will be offered again in this menu (but not inmplemented twice). We will list all operations but signalling with a (*) symbol the ones mentioned yet._
 
-**1. Get item data by libraryId(*)**
+**1. Create a new lending**
+**2. Change lending status**
+**3. Devolution**
