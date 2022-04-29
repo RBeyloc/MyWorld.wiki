@@ -12,8 +12,11 @@ _**1**_
 
 ** Users **  
 Choose an option:  
-1.- Create a new User  
-0.- Go Back  
+1.- Create a new User   
+2.- Update user status  
+3.- List all users  
+4.- Find a user (by name and lastname)  
+0.- Go Back   
 
 _**1**_  
 
@@ -36,8 +39,11 @@ User John Doe with id number 0000001 has been created.
 
 ** Users **  
 Choose an option:  
-1.- Create a new User  
-0.- Go Back  
+1.- Create a new User    
+2.- Update user status  
+3.- List all users  
+4.- Find a user (by name and lastname)  
+0.- Go Back    
 
 _**0**_   
 
@@ -53,8 +59,10 @@ Choose a topic:
 _**2**_  
 
 ** Items **  
-Choose an option:  
-1.- Create a new Item  
+Choose an option:   
+1.- Create a new item  
+2.- Get item info by SKU  
+3.- List all items  
 0.- Go back   
  
 _**1**_  
@@ -62,8 +70,19 @@ _**1**_
 ** Create a new item **    
 Write item's title    
 **Around the world in 80 days**  
+Write item's author  
+**Jules Vernes**  
 
 Item with title Around the world in 80 days and SKU number 000000001 has been created.  
+
+** Items **  
+Choose an option:   
+1.- Create a new item  
+2.- Get item info by SKU  
+3.- List all items  
+0.- Go back   
+
+_**0**_  
 
 ....................................  
 Choose a topic:  
@@ -77,9 +96,10 @@ Choose a topic:
 _**3**_  
 
 ** Lending Service **  
-1.- Create a new item lending  
-
-0.- Go back   
+1.- Create a new lending  
+2.- Check a lending searching by Item SKU  
+3.- Return a lending  
+0.- Go back     
 
 _**1**_  
 
@@ -100,9 +120,10 @@ Item: Around the world in 80 days
 Return date: 15/05/2022  
 
 ** Lending Service **  
-1.- Create a new item lending  
-
-0.- Go back  
+1.- Create a new lending  
+2.- Check a lending searching by Item SKU  
+3.- Return a lending  
+0.- Go back     
 
 _**0**_  
 
@@ -113,6 +134,60 @@ Choose a topic:
 3.- Lending  
 
 0.- Exit  
+
+_**1**_  
+
+** Users **  
+Choose an option:  
+1.- Create a new User   
+2.- Update user status  
+3.- List all users  
+4.- Find a user (by name and lastname)  
+0.- Go Back   
+
+_**3**_
+
+0000001 - John Doe - 6671234321
+
+** Users **  
+Choose an option:  
+1.- Create a new User   
+2.- Update user status  
+3.- List all users  
+4.- Find a user (by name and lastname)  
+0.- Go Back   
+
+_**4**_
+
+Write name and lastname:
+_**John Doe**__
+
+John Doe
+Adress: 42 Wallaby Way, Sidney
+Phone: 6671234321
+Email: johndoe@gmail.com
+Age: 27
+Actual lends: 
+- Around the world in 80 days(SKU:000000001) - Return date: 15/05/2022  
+
+** Users **  
+Choose an option:  
+1.- Create a new User   
+2.- Update user status  
+3.- List all users  
+4.- Find a user (by name and lastname)  
+0.- Go Back  
+
+_**0**__
+
+** Items **  
+Choose an option:   
+1.- Create a new item  
+2.- Get item info by SKU  
+3.- List all items  
+0.- Go back   
+
+
 
 _**0**_
 
