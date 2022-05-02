@@ -50,4 +50,4 @@ _This diagram shows the initial concept of the MVC engine that is going to be us
 
 ### Entity classes diagram
 
-![MVC - UML Diagram v 0.0](https://github.com/RBeyloc/MyWorld/blob/master/MyWorld/documentationImages/MVC%20UML%20Class%20entities UML.png)
+![Entities UML Class Diagram](https://github.com/RBeyloc/MyWorld/blob/master/MyWorld/documentationImages/entities_UML.png)
