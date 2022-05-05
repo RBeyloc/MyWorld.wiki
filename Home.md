@@ -63,6 +63,39 @@ We will implement three next functionalities in this verison:
 * Update an item  
 * Returning a book previously borrowed 
 
+### v0.4   
+**Goal**     
+Improve the lending security.   
+
+**Description**   
+For now, the lending system is not doing any check. From now on, everytime we create a new Lending, we will check if the user has any penalty and if the item is available.  
+
+### v1.0   
+**Goal**     
+An app for librarians which help to manage differents items, users and lendings.   
+
+**Description**   
+The applicacion will have different 3 different classes User, Ejemplar and Lending.  
+The user will be able to do different things from the 3 diferent clases:  
+From user:  
+* Create a new user  
+* List all users  
+* Update user information (name, surname, birthdate, adress, email, phoneNumber, status)   
+* See all user information searching by their idNumber.    
+From item:  
+* Create a new item  
+* List all items  
+* Update item information (title, author)  
+* List only items available  
+* Delete an item  
+From Lending:  
+* Create a new lending  
+* List all lendings
+* List overdue lendings
+* Return a lending.
+
+
+
 ## Mockups
 
 [Mockup v 0.1](https://github.com/RBeyloc/MyWorld/wiki/Mockup-v-0.1)
