@@ -77,17 +77,20 @@ An app for librarians which help to manage differents items, users and lendings.
 **Description**   
 The applicacion will have different 3 different classes User, Ejemplar and Lending.  
 The user will be able to do different things from the 3 diferent clases:  
+
 **From user:**  
 * Create a new user  
 * List all users  
 * Update user information (name, surname, birthdate, adress, email, phoneNumber, status)   
 * See all user information searching by their idNumber.    
+
 **From item:**  
 * Create a new item  
 * List all items  
 * Update item information (title, author)  
 * List only items available  
 * Delete an item  
+
 **From Lending:**  
 * Create a new lending  
 * List all lendings
