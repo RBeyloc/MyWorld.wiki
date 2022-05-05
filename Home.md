@@ -43,6 +43,23 @@ MyWorld is a console application that manages the main 3 operations for a librar
 * Create a new item  
 * Create a new lending  
 
+### v0.2  
+**Goal**    
+We will see a list of the DDBB of each class.
+
+**Description**  
+
+
+### v0.3  
+**Goal**    
+Add some differents options to each class
+
+**Description**  
+We will implement three next functionalities in this verison:  
+* Update a user  
+* Update an item  
+* Returning a book previously borrowed 
+
 ## Mockups
 
 [Mockup v 0.1](https://github.com/RBeyloc/MyWorld/wiki/Mockup-v-0.1)
