@@ -70,7 +70,7 @@ Improve the lending security.
 **Description**   
 For now, the lending system is not doing any check. From now on, everytime we create a new Lending, we will check if the user has any penalty and if the item is available.  
 
-### v1.0   
+## v1.0   
 **Goal**     
 An app for librarians which help to manage differents items, users and lendings.   
 
