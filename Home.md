@@ -33,7 +33,7 @@ Ricard Beyloc
 * 
 * 
 ## Versions  
-### V0.1  
+### v0.1  
 **Goal**    
 From a very basic three-classes project we transform this releas into an MVC pattern with packages, domains, and tests.  
 
