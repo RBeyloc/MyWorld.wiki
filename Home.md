@@ -32,16 +32,16 @@ Ricard Beyloc
 * 
 * 
 * 
-## Versions
-#V0.1
-#Goal
-From a very basic three-classes project we transform this releas into an MVC pattern with packages, domains, and tests.
+## Versions  
+#V0.1  
+#Goal  
+From a very basic three-classes project we transform this releas into an MVC pattern with packages, domains, and tests.  
 
-Description
-MyWorld is a console application that manages the main 3 operations for a library:
-* Create a new user
-* Create a new item
-*Create a new lendint
+Description  
+MyWorld is a console application that manages the main 3 operations for a library:  
+* Create a new user  
+* Create a new item  
+* Create a new lending  
 
 ## Mockups
 
