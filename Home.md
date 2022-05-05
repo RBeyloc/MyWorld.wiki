@@ -99,12 +99,12 @@ The user will be able to do different things from the 3 diferent clases:
 
 
 
-## Mockups
+# Mockups
 
 [Mockup v 0.1](https://github.com/RBeyloc/MyWorld/wiki/Mockup-v-0.1)
 
 
-## UML Class Diagrams
+# UML Class Diagrams
 
 ### MVC engine diagram 
 
