@@ -32,7 +32,10 @@ Ricard Beyloc
 * 
 * 
 * 
-## Versions  
+## Versions 
+
+ [Trello Link ](https://trello.com/b/09PuRkEg/library-project)
+
 ### v0.1  
 **Goal**    
 From a very basic three-classes project we transform this releas into an MVC pattern with packages, domains, and tests.  
