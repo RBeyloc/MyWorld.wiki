@@ -32,11 +32,11 @@ Ricard Beyloc
 * 
 * 
 * 
-## Versions 
+# Versions 
 
  [Trello Link ](https://trello.com/b/09PuRkEg/library-project)
 
-### v0.1  
+## v0.1  
 **Goal**    
 From a very basic three-classes project we transform this releas into an MVC pattern with packages, domains, and tests.  
 
@@ -46,14 +46,14 @@ MyWorld is a console application that manages the main 3 operations for a librar
 * Create a new item  
 * Create a new lending  
 
-### v0.2  
+## v0.2  
 **Goal**    
 We will see a list of the DDBB of each class.
 
 **Description**  
 
 
-### v0.3  
+## v0.3  
 **Goal**    
 Add some differents options to each class
 
@@ -63,7 +63,7 @@ We will implement three next functionalities in this verison:
 * Update an item  
 * Returning a book previously borrowed 
 
-### v0.4   
+## v0.4   
 **Goal**     
 Improve the lending security.   
 
