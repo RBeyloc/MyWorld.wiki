@@ -52,6 +52,7 @@ We will see a list of the DDBB of each class.
 
 **Description**  
 
+[v0.2.0](https://github.com/RBeyloc/MyWorld/releases/tag/v0.2.0)
 
 ## v0.3  
 **Goal**    
